@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吴婷婷｜个人学习档案</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark archive-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#top">婷婷的学习档案</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBox">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navBox">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#top">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#profile">个人信息</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#study">学习经历</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#practice">实训记录</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#works">作品展示</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skill">技能清单</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">联系方式</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">返回登录</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="top" class="hero-section">
+        <div class="container">
+            <div id="keywordCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#keywordCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#keywordCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#keywordCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="keyword-slide keyword-one">
+                            <div class="carousel-caption">
+                                <span class="badge text-bg-light mb-3">网页设计方向</span>
+                                <h1>把课堂知识做成可以运行的页面</h1>
+                                <p>从 HTML 结构、CSS 样式到 JavaScript 交互，逐步完成自己的实训作品。</p>
+                                <a href="#profile" class="btn btn-light">查看个人档案</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="keyword-slide keyword-two">
+                            <div class="carousel-caption">
+                                <span class="badge text-bg-light mb-3">响应式布局</span>
+                                <h1>让页面在电脑和手机上都能正常显示</h1>
+                                <p>使用 Bootstrap 的栅格、导航栏、卡片和轮播组件，提高页面适配能力。</p>
+                                <a href="#practice" class="btn btn-light">查看实训记录</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="keyword-slide keyword-three">
+                            <div class="carousel-caption">
+                                <span class="badge text-bg-light mb-3">持续练习</span>
+                                <h1>在修改和调试中提高前端能力</h1>
+                                <p>通过实际制作页面，发现布局、样式、交互和文件管理中的问题。</p>
+                                <a href="#skill" class="btn btn-light">查看技能清单</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#keywordCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#keywordCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="profile" class="section-padding">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="profile-card h-100">
+                        <div class="profile-avatar">婷</div>
+                        <h3 class="mt-4">吴婷婷</h3>
+                        <p class="text-muted">计算机网络技术（网页设计方向）</p>
+
+                        <div class="tag-box">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Bootstrap</span>
+                            <span class="tag">Python</span>
+                        </div>
+
+                        <ul class="list-group list-group-flush mt-4">
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span>性别</span>
+                                <strong>女</strong>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span>学历</span>
+                                <strong>大专在读</strong>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span>所在地</span>
+                                <strong>北京</strong>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span>学习方式</span>
+                                <strong>线上课程与实训结合</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="intro-card h-100">
+                        <p class="section-label">ABOUT ME</p>
+                        <h2 class="mb-4">个人概况</h2>
+                        <p>
+                            我目前在国家开放大学学习计算机网络技术，主要学习网页设计相关内容。
+                            在制作网页的过程中，我会先整理页面结构，再调整颜色、间距和布局，
+                            最后通过浏览器预览，检查页面在不同屏幕下的显示效果。
+                        </p>
+                        <p>
+                            我已经完成了多媒体网页、表单验证、轮播图等基础实训，
+                            也尝试使用 Bootstrap 制作响应式个人介绍页面。
+                            接下来希望继续学习 JavaScript、Vue 和页面部署，
+                            让自己的作品不仅能够打开，还能更加完整、规范和容易维护。
+                        </p>
+
+                        <div class="row g-3 mt-4">
+                            <div class="col-sm-6">
+                                <div class="interest-box">
+                                    <h5>阅读</h5>
+                                    <p class="mb-0 text-muted">了解网页设计和前端开发相关知识。</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="interest-box">
+                                    <h5>摄影</h5>
+                                    <p class="mb-0 text-muted">观察生活中的色彩和构图，为页面设计积累灵感。</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="interest-box">
+                                    <h5>网页制作</h5>
+                                    <p class="mb-0 text-muted">完成简历、表单、轮播图和个人介绍页面。</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="interest-box">
+                                    <h5>学习新技术</h5>
+                                    <p class="mb-0 text-muted">尝试使用 Bootstrap、VS Code 和 Live Server 提高制作效率。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="study" class="section-padding bg-soft">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-label">EDUCATION</p>
+                <h2>学习经历</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="d-flex flex-wrap justify-content-between gap-2">
+                            <h5>国家开放大学</h5>
+                            <span class="badge text-bg-success">2025.03 — 至今</span>
+                        </div>
+                        <p class="text-muted mb-0">
+                            学习计算机网络技术专业，方向为网页设计。课程涉及 HTML、CSS、JavaScript、
+                            Vue、Python 等内容，并通过实训任务练习页面结构、样式设计、表单验证、
+                            轮播效果和响应式布局。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="practice" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-label">PRACTICE</p>
+                <h2>实训记录</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="practice-card h-100">
+                        <div class="practice-top">
+                            <span class="badge text-bg-light">多媒体网页实践</span>
+                            <span class="small text-muted">2026.12</span>
+                        </div>
+                        <h5 class="mt-3">HTML 多媒体网页</h5>
+                        <p class="text-muted">
+                            使用图片、音频和视频相关标签制作多媒体页面，并通过 CSS
+                            调整页面布局、文字层级和整体配色。
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="practice-card h-100">
+                        <div class="practice-top">
+                            <span class="badge text-bg-light">表单登录与验证实践</span>
+                            <span class="small text-muted">2026.12</span>
+                        </div>
+                        <h5 class="mt-3">登录注册表单</h5>
+                        <p class="text-muted">
+                            制作登录和注册页面，使用 JavaScript 检查用户名、密码、手机号和邮箱等内容，
+                            当输入不符合要求时给出提示。
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar bg-primary" style="width: 76%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="practice-card h-100">
+                        <div class="practice-top">
+                            <span class="badge text-bg-light">轮播图定时器实践</span>
+                            <span class="small text-muted">2026.12</span>
+                        </div>
+                        <h5 class="mt-3">轮播图自动切换</h5>
+                        <p class="text-muted">
+                            使用定时器实现图片和说明文字的自动切换，并加入鼠标移入暂停、移出继续播放的效果。
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning" style="width: 72%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="practice-card h-100">
+                        <div class="practice-top">
+                            <span class="badge text-bg-light">Bootstrap 响应式网页</span>
+                            <span class="small text-muted">2026.12</span>
+                        </div>
+                        <h5 class="mt-3">响应式个人介绍页</h5>
+                        <p class="text-muted">
+                            使用 Bootstrap 的导航栏、栅格、卡片、轮播、徽章、进度条和列表组等组件，
+                            制作能够适应电脑和手机屏幕的个人介绍网站。
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar bg-info" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新增：本人作品展示 -->
+    <section id="works" class="section-padding bg-soft">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-label">MY WORKS</p>
+                <h2>本人作品展示</h2>
+                <p class="text-muted mb-0">这里展示我的图片作品和视频作品，后续还可以继续补充新的内容。</p>
+            </div>
+
+            <h4 class="works-subtitle">图片作品</h4>
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="work-card h-100">
+                        <img src="images/1.jpg" alt="图片作品一" class="work-media">
+                        <div class="work-body">
+                            <h5>图片作品一</h5>
+                            <p class="text-muted mb-0">用于网页展示的图片素材。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="work-card h-100">
+                        <img src="images/2.jpg" alt="图片作品二" class="work-media">
+                        <div class="work-body">
+                            <h5>图片作品二</h5>
+                            <p class="text-muted mb-0">用于网页展示的图片素材。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="work-card h-100">
+                        <img src="images/3.jpg" alt="图片作品三" class="work-media">
+                        <div class="work-body">
+                            <h5>图片作品三</h5>
+                            <p class="text-muted mb-0">用于网页展示的图片素材。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="works-subtitle">视频作品</h4>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="work-card h-100">
+                        <video class="work-media" controls preload="metadata">
+                            <source src="video/video-1.mp4" type="video/mp4">
+                            您的浏览器不支持视频播放。
+                        </video>
+                        <div class="work-body">
+                            <h5>视频作品一</h5>
+                            <p class="text-muted mb-0">网页中的视频展示内容。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="work-card h-100">
+                        <video class="work-media" controls preload="metadata">
+                            <source src="video/video-2.mp4" type="video/mp4">
+                            您的浏览器不支持视频播放。
+                        </video>
+                        <div class="work-body">
+                            <h5>视频作品二</h5>
+                            <p class="text-muted mb-0">网页中的视频展示内容。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="work-card h-100">
+                        <video class="work-media" controls preload="metadata">
+                            <source src="video/video-3.mp4" type="video/mp4">
+                            您的浏览器不支持视频播放。
+                        </video>
+                        <div class="work-body">
+                            <h5>视频作品三</h5>
+                            <p class="text-muted mb-0">网页中的视频展示内容。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skill" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-label">SKILLS</p>
+                <h2>技能清单</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-4">
+                    <div class="skill-card">
+                        <div class="skill-index">01</div>
+                        <h5>HTML 基础</h5>
+                        <p class="text-muted mb-0">掌握网页基本结构、常用标签、表单、链接和多媒体内容。</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="skill-card">
+                        <div class="skill-index">02</div>
+                        <h5>CSS 布局</h5>
+                        <p class="text-muted mb-0">了解选择器、盒模型、Flex、Grid、定位和响应式样式。</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="skill-card">
+                        <div class="skill-index">03</div>
+                        <h5>JavaScript</h5>
+                        <p class="text-muted mb-0">能够完成表单验证、定时器、轮播图和简单的页面交互。</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="skill-card">
+                        <div class="skill-index">04</div>
+                        <h5>Bootstrap</h5>
+                        <p class="text-muted mb-0">使用栅格、导航栏、卡片、轮播、按钮、表单和列表组等组件。</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="skill-card">
+                        <div class="skill-index">05</div>
+                        <h5>开发工具</h5>
+                        <p class="text-muted mb-0">能够使用 VS Code 和 Live Server 编写、预览和调试页面。</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="skill-card">
+                        <div class="skill-index">06</div>
+                        <h5>Python 基础</h5>
+                        <p class="text-muted mb-0">了解基础语法、数据处理和简单的文本分析方法。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-panel">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <p class="section-label">CONTACT</p>
+                        <h2>欢迎交流网页制作问题</h2>
+                        <p class="mb-0">
+                            如果需要交流页面布局、Bootstrap 使用、表单验证或实训报告整理，
+                            可以通过下面的方式联系我。
+                        </p>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="list-group">
+                            <div class="list-group-item">
+                                <strong>电话：</strong>18612403371
+                            </div>
+                            <div class="list-group-item">
+                                <strong>邮箱：</strong>269833626@qq.com
+                            </div>
+                            <div class="list-group-item">
+                                <strong>所在地：</strong>北京
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="archive-footer">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 吴婷婷的 Bootstrap 个人学习档案</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
